@@ -1,0 +1,26 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Banco de dados
+*.db
+*.sqlite
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromeDriver cache
+.wdm/
+
+# Dados sensíveis / arquivos locais
+*.xlsx
+!clientes_exemplo.xlsx
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
